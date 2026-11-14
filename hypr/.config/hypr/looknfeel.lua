@@ -49,6 +49,11 @@ hl.config({
 --   },
 -- })
 
+-- Theme-colored borders for windows that refuse grouping (pypr scratchpads).
+-- Rendered from omarchy/.config/omarchy/themed/hyprland-nogroup.lua.tpl; a
+-- theme without colors.toml renders no templates, so the file may be missing.
+require("default.hypr.require_optional").module("omarchy.current.theme.hyprland-nogroup")
+
 -- Opt another application in to Omarchy's standard transparency.
 -- Find its class with: hyprctl clients
 -- o.transparent_window("my-app")
