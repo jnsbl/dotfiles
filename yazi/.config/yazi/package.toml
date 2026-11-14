@@ -18,7 +18,5 @@ use = "yazi-rs/plugins:jump-to-char"
 rev = "c591a36"
 hash = "7a4b4237223aaa94e589d1c01a23542a"
 
-[[flavor.deps]]
-use = "BennyOe/tokyo-night"
-rev = "8e6296f"
-hash = "d9da921c3bd37ba32ee27a8a7a40461f"
+[flavor]
+deps = []

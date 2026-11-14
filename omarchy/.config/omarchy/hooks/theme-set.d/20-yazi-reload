@@ -1,0 +1,14 @@
+#!/bin/bash
+
+# Recolor running yazi instances after an Omarchy theme switch.
+#
+# Omarchy renders themed/yazi-flavor.toml.tpl and yazi-tmtheme.xml.tpl before
+# it runs theme-set hooks, so the omarchy flavor already holds the new colors.
+# `app:theme` makes yazi re-read its flavor; receiver 0 sends it to every
+# running instance. Code-preview colors keep the old theme until yazi restarts,
+# because yazi caches the tmtheme by path.
+
+command -v ya >/dev/null || exit 0
+
+# Fails with "No receiver found" when no yazi is running; nothing to reload then.
+ya emit-to 0 app:theme >/dev/null 2>&1 || true
