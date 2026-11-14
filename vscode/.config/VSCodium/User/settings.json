@@ -36,7 +36,7 @@
     "editor.fontLigatures": true,
     "git.openRepositoryInParentFolders": "never",
     "workbench.editor.empty.hint": "hidden",
-    "workbench.colorTheme": "Omarchy",
+    "workbench.colorTheme": "Gruvbox Dark Medium",
     "redhat.telemetry.enabled": false,
     "editor.fontSize": 13,
     "terminal.integrated.fontSize": 12,
@@ -58,5 +58,6 @@
         "claude-native"
     ],
     "terminal.integrated.initialHint": false,
-    "update.showReleaseNotes": false
+    "update.showReleaseNotes": false,
+    "claudeCode.focusView": true
 }
