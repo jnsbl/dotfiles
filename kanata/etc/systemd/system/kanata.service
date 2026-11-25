@@ -9,4 +9,4 @@ ExecStart=/usr/bin/kanata -c /etc/kanata/kanata.kbd
 Restart=no
 
 [Install]
-WantedBy=sysinit.target
+WantedBy=multi-user.target
