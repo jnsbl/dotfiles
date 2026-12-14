@@ -181,3 +181,5 @@
 [global]
 [diff-so-fancy]
 	markEmptyLines = false
+[url "git@gitlab.com:"]
+	insteadOf = https://gitlab.com/
