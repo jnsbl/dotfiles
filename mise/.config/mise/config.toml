@@ -1,0 +1,12 @@
+[tools]
+node = "24"
+python = "3.13"
+# uunpm / uunpx (allowlist-checked npm/npx, required at work). Installed as
+# standalone mise tools so they survive Node upgrades; aliased in zsh/.zshrc.
+"npm:uu-safe-npm" = "latest"
+"npm:uu-safe-npx" = "latest"
+
+[settings]
+disable_tools = ["python"]
+
+[settings.upgrade]
