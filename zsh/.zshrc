@@ -205,7 +205,7 @@ else
   esac
 fi
 
-alias man 'man --pager="less --QUIET"' # https://wiki.archlinux.org/title/PC_speaker#Less_pager
+alias man='man --pager="less --QUIET"' # https://wiki.archlinux.org/title/PC_speaker#Less_pager
 alias md='glow'
 
 alias npm='uunpm'
