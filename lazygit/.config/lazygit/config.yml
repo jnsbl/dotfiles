@@ -6,3 +6,5 @@ gui:
   theme:
     selectedLineBgColor:
       - reverse
+update:
+  method: never
