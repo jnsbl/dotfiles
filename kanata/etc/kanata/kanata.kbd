@@ -45,10 +45,11 @@
   lctl   lmet   lalt                 @spacefn                    ralt   rmet   rctl
 )
 
+;; AG-grv = AltGr+grv, which types a backtick on the Czech layout
 (deflayer navigation
   XX     f1     f2     f3     f4     f5     f6     f7     f8     f9     f10    f11    f12    XX
   XX     left   up     right  XX     XX     home   pgdn   pgup   end    XX     XX     XX
-  XX     S-left down   S-right XX     XX     left   down   up     right  XX     XX     XX     XX
+  XX     S-left down   S-right AG-grv XX     left   down   up     right  XX     XX     XX     XX
   _      XX     XX     XX     XX     spc    XX     bspc   del    XX     XX     XX     _
   _      _      _                    spc                         _      _      _
 )
